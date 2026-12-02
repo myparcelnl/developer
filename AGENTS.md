@@ -2,26 +2,6 @@
 
 MyParcel has two developer portals: this one, and [myparcelnl/developer-portal](https://github.com/myparcelnl/developer-portal) (developer.myparcel.com). When you change content that both have, such as an SDK page or a plugin manual, check the other one too.
 
-## Agent skills
-
-Use these skills when they are available:
-
-| Task                                   | Skill                                               |
-| -------------------------------------- | --------------------------------------------------- |
-| Create or change a `.md` file          | `ai-basekit:documentation`                          |
-| Write prose                            | `external-integrations-basekit:writing-style`       |
-| Open a pull request or a stack of them | `external-integrations-basekit:github-pull-request` |
-
-If one is missing, tell the user once. MyParcel employees install them with:
-
-```
-/plugin marketplace add mypadev/ai-plugins
-/plugin install ai-basekit@myparcel-claude-code-marketplace
-/plugin install external-integrations-basekit@myparcel-claude-code-marketplace
-```
-
-Without the skills, follow [Writing](#writing) and [Pull requests](#pull-requests).
-
 ## Pages
 
 - Front matter, headings and components: see `src/contributing.md`. Containers are only `::: tip` and `::: note`.
