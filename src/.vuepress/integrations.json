@@ -521,5 +521,13 @@
     "documentation": "https://tillox.nl/integraties/myparcel/",
     "image": "tillox.png",
     "url": "https://tillox.nl/"
+  },
+  {
+    "name": "ordersyncer",
+    "title": "OrderSyncer",
+    "type": "api",
+    "documentation": "https://docs.ordersyncer.nl/artikelen/myparcel-koppelen",
+    "image": "ordersyncer.svg",
+    "url": "https://ordersyncer.nl/"
   }
 ]
