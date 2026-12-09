@@ -12,6 +12,11 @@ actions:
     variant: outlineLight
     link: /contact.html
 
+tag:
+  label: MCP-bèta
+  text: Vraag toegang aan
+  link: '#mcp-beta'
+
 tree:
   - title: Explore.
     render:
@@ -39,6 +44,29 @@ tree:
             icon: integrations
             subtitle: Hier vind je onze integraties met allerlei platformen en tools.
             link: /nl/integraties.html
+
+  - render:
+      attributes:
+        class: 'grid-cols-1'
+      children:
+        - component: HomeMcpBeta
+          attributes:
+            label: MCP-bèta
+            title: Verbind je AI-assistent met MyParcel.
+            text: 'De MyParcel MCP-server verbindt AI-assistenten die het Model Context Protocol ondersteunen met je MyParcel-account. De bèta is gesloten: vraag toegang aan om mee te doen.'
+            points:
+              - Werkt met assistenten die MCP ondersteunen
+              - Je logt in met je MyParcel-account
+            buttonText: Vraag bèta-toegang aan
+            link: https://mcp.myparcel.ai/beta
+            diagram:
+              - title: Je AI-assistent
+                image: /images/mcp/ai-assistant.svg
+              - title: MCP-server
+                image: /images/mcp/mcp-server.svg
+                subtitle: mcp.myparcel.ai
+              - title: Je MyParcel-account
+                icon: myparcel
 
   - title: Haal het meeste uit onze service.
     subtitle: Deze klanten gebruiken een custom implementatie om hun MyParcel zendingen te beheren.

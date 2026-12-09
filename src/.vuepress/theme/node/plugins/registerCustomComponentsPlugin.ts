@@ -6,6 +6,7 @@ import {DIR_CLIENT} from '../../shared/directories';
 
 const additionalComponents = {
   HomeLink: '@mptheme/client/views/home/home-link/HomeLink.vue',
+  HomeMcpBeta: '@mptheme/client/views/home/home-mcp-beta/HomeMcpBeta.vue',
   HomePartnerBrand: '@mptheme/client/views/home/home-partner-brand/HomePartnerBrand.vue',
 };
 

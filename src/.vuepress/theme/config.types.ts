@@ -69,6 +69,14 @@ export interface MyPaHomepageFrontmatter {
     link: string;
     variant: string;
   }[];
+  /**
+   * A small link below the hero buttons, for example to a section further down the page.
+   */
+  tag?: {
+    label: string;
+    text: string;
+    link: string;
+  };
   tree: {
     title?: string;
     subtitle?: string;
