@@ -529,5 +529,13 @@
     "documentation": "https://docs.ordersyncer.nl/artikelen/myparcel-koppelen",
     "image": "ordersyncer.svg",
     "url": "https://ordersyncer.nl/"
+  },
+  {
+    "name": "channelchain",
+    "title": "ChannelChain",
+    "type": "api",
+    "documentation": "https://channelchain.eu/help/myparcel-koppelen",
+    "image": "channelchain.svg",
+    "url": "https://channelchain.eu/"
   }
 ]
