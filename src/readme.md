@@ -12,6 +12,11 @@ actions:
     variant: outlineLight
     link: /contact.html
 
+tag:
+  label: MCP beta
+  text: Request access
+  link: '#mcp-beta'
+
 tree:
   - title: Explore.
     render:
@@ -39,6 +44,29 @@ tree:
             icon: integrations
             subtitle: This is where you can find our integrations with various external services and platforms.
             link: /integrations.html
+
+  - render:
+      attributes:
+        class: 'grid-cols-1'
+      children:
+        - component: HomeMcpBeta
+          attributes:
+            label: MCP beta
+            title: Connect your AI assistant to MyParcel.
+            text: 'The MyParcel MCP server connects AI assistants that support the Model Context Protocol to your MyParcel account. The beta is closed: request access to take part.'
+            points:
+              - Works with assistants that support MCP
+              - You sign in with your MyParcel account
+            buttonText: Request beta access
+            link: https://mcp.myparcel.ai/beta
+            diagram:
+              - title: Your AI assistant
+                image: /images/mcp/ai-assistant.svg
+              - title: MCP server
+                image: /images/mcp/mcp-server.svg
+                subtitle: mcp.myparcel.ai
+              - title: Your MyParcel account
+                icon: myparcel
 
   - title: Get the most out of our service.
     subtitle: These customers are using a custom implementation for managing their MyParcel shipments.
