@@ -537,5 +537,13 @@
     "documentation": "https://channelchain.eu/help/myparcel-koppelen",
     "image": "channelchain.svg",
     "url": "https://channelchain.eu/"
+  },
+  {
+    "name": "count-it",
+    "title": "Count-IT",
+    "type": "api",
+    "documentation": "https://www.count-it.eu/nl/koppelingen/myparcel",
+    "image": "count-it.png",
+    "url": "https://www.count-it.eu/"
   }
 ]
